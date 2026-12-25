@@ -66,7 +66,7 @@ func UniqueDynamicEnvName(id types.NamespacedName) string {
 	return fmt.Sprintf("%s-%s", ns, name)
 }
 
-// Validate intersection between two slices is not empty/
+// Validate intersection between two slices is not empty.
 func CommonValueExists(l1, l2 []string) bool {
 	for _, s := range l2 {
 		if slices.Contains(l1, s) {

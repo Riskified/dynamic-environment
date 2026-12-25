@@ -62,7 +62,7 @@ func init() {
 	//+kubebuilder:scaffold:scheme
 }
 
-// A flag parser for list of strings
+// A flag parser for a list of strings
 type arrayFlags []string
 
 func (i *arrayFlags) String() string {

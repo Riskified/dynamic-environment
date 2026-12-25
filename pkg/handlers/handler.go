@@ -39,7 +39,7 @@ type SRHandler interface {
 	ApplyStatus(context.Context, riskifiedv1alpha1.ResourceStatus) error
 }
 
-// MultiResourceHandler is a spacial kind of Handler as it may affect several resources.
+// MultiResourceHandler is a special kind of Handler as it may affect several resources.
 type MRHandler interface {
 	BaseHandler
 	// Computes the status of all the services which are affected by this handler. It doesn't change
